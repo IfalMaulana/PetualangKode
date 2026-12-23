@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+    background: #14213d;
+    color: #fff;
+    font: 17px/1.5 sans-serif;
+    padding: 20px;
+    max-width: 520px;
+    margin: auto
+}
+
+h1 {
+    color: #ffca3a;
+    font-size: 30px
+}
+
+button,
+input {
+    font: inherit;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    margin: 6px 0;
+    border: 0;
+    border-radius: 8px
+}
+
+button {
+    background: #fff;
+    color: #14213d;
+    text-align: left
+}
+
+button:disabled {
+    opacity: .4
+}
+
+.u {
+    background: #ffca3a;
+    font-weight: bold
+}
+
+pre {
+    background: #000;
+    color: #8ce99a;
+    padding: 12px;
+    border-radius: 8px;
+    white-space: pre-wrap
+}
+
+.b {
+    background: #2b9348;
+    color: #fff
+}
+
+.s {
+    background: #c1121f;
+    color: #fff
+}
+
+body {
+    background: linear-gradient(160deg, #14213d, #3a1c71);
+    min-height: 100vh
+}
+
+button {
+    transition: transform .12s;
+    box-shadow: 0 4px 0 #0006
+}
+
+button:active {
+    transform: translateY(4px);
+    box-shadow: none
+}
+
+.masuk {
+    animation: masuk .35s ease-out
+}
+
+.goyang {
+    animation: goyang .4s
+}
+
+.robot {
+    font-size: 64px;
+    text-align: center;
+    animation: melayang 2s ease-in-out infinite
+}
+
+.bar {
+    height: 10px;
+    background: #fff3;
+    border-radius: 9px;
+    margin: 6px 0;
+    overflow: hidden
+}
+
+.bar i {
+    display: block;
+    height: 100%;
+    background: #8ce99a;
+    transition: width .3s
+}
+
+#wb {
+    background: #ffca3a
+}
+
+#wb.kritis {
+    background: #ff4d4d
+}
+
+.konfeti {
+    position: fixed;
+    top: -20px;
+    width: 9px;
+    height: 14px;
+    pointer-events: none;
+    animation: jatuh 1.6s linear forwards
+}
+
+@keyframes masuk {
+    from {
+        opacity: 0;
+        transform: translateX(30px)
+    }
+}
+
+@keyframes goyang {
+    25% {
+        transform: translateX(-12px)
+    }
+
+    75% {
+        transform: translateX(12px)
+    }
+}
+
+@keyframes melayang {
+    50% {
+        transform: translateY(-10px)
+    }
+}
+
+@keyframes jatuh {
+    to {
+        transform: translateY(105vh) rotate(720deg)
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    * {
+        animation: none !important
+    }
+}
